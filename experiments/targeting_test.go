@@ -573,6 +573,46 @@ func TestComparisonNode(t *testing.T) {
 	}
 }
 
+func TestComparisonNodeInputs(t *testing.T) {
+	for _, tt := range []struct {
+		name         string
+		targetConfig string
+		input        interface{}
+		expected     bool
+	}{
+		{
+			name:         "float match",
+			targetConfig: `{"GE": {"field": "app_version", "value": 2.5}}`,
+			input:        2.5,
+			expected:     true,
+		},
+		{
+			name:         "float no match",
+			targetConfig: `{"GE": {"field": "app_version", "value": 2.5}}`,
+			input:        2.4,
+			expected:     false,
+		},
+		{
+			// SimpleExperiment.Variant lowercases the argument names
+			name:         "mixed case field",
+			targetConfig: `{"GE": {"field": "App_Version", "value": 2}}`,
+			input:        3,
+			expected:     true,
+		},
+	} {
+		t.Run(tt.name, func(t *testing.T) {
+			targeting, err := NewTargeting([]byte(tt.targetConfig))
+			if err != nil {
+				t.Fatal(err)
+			}
+			result := targeting.Evaluate(map[string]interface{}{"app_version": tt.input})
+			if result != tt.expected {
+				t.Errorf("expected result %t, actual: %t", tt.expected, result)
+			}
+		})
+	}
+}
+
 func TestComparisonNodeBadInput(t *testing.T) {
 	tests := []struct {
 		name         string

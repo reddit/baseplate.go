@@ -271,7 +271,7 @@ func NewComparisonNode(inputs map[string]interface{}, comparer less) (*Compariso
 		return nil, TargetingNodeError("ComparisonNode expects input key 'value'.")
 	}
 	return &ComparisonNode{
-		field:    field.(string),
+		field:    strings.ToLower(field.(string)),
 		value:    value,
 		comparer: comparer,
 	}, nil
@@ -291,7 +291,7 @@ func (n *ComparisonNode) Evaluate(inputs map[string]interface{}) bool {
 	case int:
 		return n.comparer(float64(cv), value)
 	case float64:
-		n.comparer(cv, value)
+		return n.comparer(cv, value)
 	}
 	return false
 }
