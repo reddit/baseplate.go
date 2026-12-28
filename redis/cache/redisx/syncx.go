@@ -24,7 +24,7 @@ import (
 //     input.
 //  2. Integers: "*int64" is the only type you can use as the response input.
 //  3. Bulk strings: "*[]byte", the type returned by redispipe for these commands,
-//     is supported as a response input.  In additon, you may use a "string" or
+//     is supported as a response input.  In addition, you may use a "string" or
 //     "int64" and we will attempt to convert the "[]byte" response to that value.
 //     Note that this is done by converting it to a "string" first and, in the
 //     case of "int64", parsing it into an integer. You can also use "*string"

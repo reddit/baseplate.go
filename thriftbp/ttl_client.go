@@ -26,7 +26,7 @@ var _ Client = (*ttlClient)(nil)
 type ttlClientState struct {
 	client     thrift.TClient
 	transport  *countingDelegateTransport
-	expiration time.Time // if expiration is zero, then the client will be kept open indefinetly.
+	expiration time.Time // if expiration is zero, then the client will be kept open indefinitely.
 	timer      *time.Timer
 	closed     bool
 }

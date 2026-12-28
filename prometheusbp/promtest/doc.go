@@ -1,2 +1,2 @@
-// Package promtest provides test utilites for testing Prometheus metrics.
+// Package promtest provides test utilities for testing Prometheus metrics.
 package promtest

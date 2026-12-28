@@ -242,7 +242,7 @@ func Serve(ctx context.Context, args ServeArgs) error {
 	return <-shutdownChannel
 }
 
-// ParseConfigYAML loads the baseplate config into the structed pointed to by cfgPointer.
+// ParseConfigYAML loads the baseplate config into the struct pointed to by cfgPointer.
 //
 // The configuration file is located based on the $BASEPLATE_CONFIG_PATH
 // environment variable.
@@ -291,7 +291,7 @@ func ParseConfigYAML(cfgPointer Configer) error {
 	return configbp.ParseStrictFile(configbp.BaseplateConfigPath, cfgPointer)
 }
 
-// NewArgs defines the args used in New functino.
+// NewArgs defines the args used in New function.
 type NewArgs struct {
 	// Required. New will panic if this is nil.
 	Config Configer

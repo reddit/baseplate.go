@@ -35,7 +35,7 @@ func GetMockTProcessorName(ctx context.Context) (string, bool) {
 	return val, ok
 }
 
-// MockTProcessor can be used to create a mock object that fufills the
+// MockTProcessor can be used to create a mock object that fulfills the
 // BaseplateProcessor interface in testing.
 type MockTProcessor struct {
 	tb           testing.TB
@@ -194,14 +194,14 @@ func NewRecordedClient(c thrift.TClient) *RecordedClient {
 // Calls returns a copy of all of recorded Calls.
 //
 // Calls is not thread-safe and may panic if used across threads if the number
-// of calls changes between the copy buffer being intialized and copied.
+// of calls changes between the copy buffer being initialized and copied.
 func (c RecordedClient) Calls() []RecordedCall {
 	calls := make([]RecordedCall, len(c.calls))
 	copy(calls, c.calls)
 	return calls
 }
 
-// Call fufills the thrift.TClient interface. It will record the inputs to Call
+// Call fulfills the thrift.TClient interface. It will record the inputs to Call
 // and either return the result of the inner client.Call or nil if the inner
 // client is nil.
 func (c *RecordedClient) Call(ctx context.Context, method string, args, result thrift.TStruct) (thrift.ResponseMeta, error) {

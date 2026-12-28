@@ -179,7 +179,7 @@ func InjectServerSpanWithArgs(args MonitorServerArgs) thrift.ProcessorMiddleware
 
 // InitializeEdgeContext sets an edge request context created from the Thrift
 // headers set on the context onto the context and configures Thrift to forward
-// the edge requent context header on any Thrift calls made by the server.
+// the edge request context header on any Thrift calls made by the server.
 func InitializeEdgeContext(ctx context.Context, impl ecinterface.Interface) context.Context {
 	header, ok := header(ctx, transport.HeaderEdgeRequest)
 	if !ok {

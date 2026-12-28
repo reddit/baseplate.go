@@ -11,7 +11,7 @@ import (
 // HandlerFunc handles a single HTTP request and can be wrapped in Middleware.
 //
 // The base context is extracted from the http.Request and should be used rather
-// than the context in http.Request.  This is provided for conveinence and
+// than the context in http.Request.  This is provided for convenience and
 // consistency across Baseplate.
 //
 // HandlerFuncs are free to write directly to the given ResponseWriter but

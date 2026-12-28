@@ -66,7 +66,7 @@ func ContextErrorFilter(err error, next retry.RetryIfFunc) bool {
 // calls the next filter in the chain.
 //
 // This filter assumes that the error is due to a problem with the specific
-// connection that was used to make the requset and using a new connection would
+// connection that was used to make the request and using a new connection would
 // fix the problem, which is why it retries on every net.Error error rather than
 // inspecting the error for more details to determine if it is appropriate to
 // retry or not.
@@ -74,7 +74,7 @@ func ContextErrorFilter(err error, next retry.RetryIfFunc) bool {
 // This should only be used for idempotent requests.  You don't want to retry
 // calls that have side effects if the network connection broke down sometime
 // between sending and receiving since you have no way of knowing if the callee
-// receieved and is already processing your request.
+// received and is already processing your request.
 func NetworkErrorFilter(err error, next retry.RetryIfFunc) bool {
 	if !errors.Is(err, context.DeadlineExceeded) && errors.As(err, new(net.Error)) {
 		return true

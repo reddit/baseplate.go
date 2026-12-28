@@ -63,7 +63,7 @@ func (be Batch) Len() int {
 // Otherwise, As will try errors.As against all errors in this batch,
 // returning the first match.
 //
-// See Is for the discussion of possiblity of infinite loop.
+// See Is for the discussion of possibility of infinite loop.
 func (be Batch) As(v interface{}) bool {
 	if target, ok := v.(*Batch); ok {
 		*target = be

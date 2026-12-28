@@ -26,7 +26,7 @@ type Config struct {
 	// headers from the client.
 	SampleRate float64 `yaml:"sampleRate"`
 
-	// Logger, if non-nil, will be used to log additional informations Record
+	// Logger, if non-nil, will be used to log additional information Record
 	// returned certain errors.
 	Logger log.Wrapper `yaml:"logger"`
 

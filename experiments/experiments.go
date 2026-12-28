@@ -405,7 +405,7 @@ type ExperimentEvent struct {
 	// UserID identifies the user who is being exposed to the experimental
 	// treatment (optional).
 	UserID string
-	// LoggedIn indiciates whether the user is authenticated (optional).
+	// LoggedIn indicates whether the user is authenticated (optional).
 	LoggedIn *bool
 	// CookieCreatedAt is the timestamp when the cookie for the user has been
 	// generated (optional).

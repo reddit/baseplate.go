@@ -192,7 +192,7 @@ func (args ServerArgs) ValidateAndSetDefaults() (ServerArgs, error) {
 	return args, errors.Join(errs...)
 }
 
-// SetupEndpoints calls ValidateAndSetDefaults and registeres the Endpoints
+// SetupEndpoints calls ValidateAndSetDefaults and registers the Endpoints
 // in args to the EndpointRegistry in args and returns the fully setup ServerArgs.
 //
 // SetupEndpoints does not generally need to be called manually but can

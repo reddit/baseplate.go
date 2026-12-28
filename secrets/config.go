@@ -18,7 +18,7 @@ var (
 	})
 )
 
-// Config is the confuration struct for the secrets package.
+// Config is the configuration struct for the secrets package.
 //
 // Can be deserialized from YAML.
 type Config struct {

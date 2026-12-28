@@ -15,7 +15,7 @@ import (
 type RedispipeError struct {
 	// Errorx is the Error wrapped by the RedispipeError.
 	// Note, this is not embedded because Error ends up conflicting with the
-	// Error() function we must implement to fufill the error interface.
+	// Error() function we must implement to fulfill the error interface.
 	Errorx *errorx.Error
 }
 

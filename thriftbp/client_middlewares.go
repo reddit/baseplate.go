@@ -252,7 +252,7 @@ func ForwardEdgeRequestContext(ecImpl ecinterface.Interface) thrift.ClientMiddle
 }
 
 // SetDeadlineBudget is the client middleware implementing Phase 1 of Baseplate
-// deadline propogation.
+// deadline propagation.
 func SetDeadlineBudget(next thrift.TClient) thrift.TClient {
 	return thrift.WrappedTClient{
 		Wrapped: func(ctx context.Context, method string, args, result thrift.TStruct) (thrift.ResponseMeta, error) {
@@ -358,7 +358,7 @@ var (
 // * thrift_client_active_requests gauge with labels:
 //
 //   - thrift_method: the method of the endpoint called
-//   - thrift_client_name: an arbitray short string representing the backend the client is connecting to, the remoteServerSlug arg
+//   - thrift_client_name: an arbitrary short string representing the backend the client is connecting to, the remoteServerSlug arg
 //
 // * thrift_client_latency_seconds histogram with labels above plus:
 //

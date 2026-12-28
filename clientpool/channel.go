@@ -171,7 +171,7 @@ func (cp *channelPool) Close() error {
 	return lastErr
 }
 
-// NumActiveClients returns the number of clients curently given out for use.
+// NumActiveClients returns the number of clients currently given out for use.
 func (cp *channelPool) NumActiveClients() int32 {
 	return cp.numActive.Load()
 }
