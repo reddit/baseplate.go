@@ -128,7 +128,7 @@ type HTMLBody interface {
 	TemplateName() string
 }
 
-// BaseHTMLBody can be embedded in another struct to allow that struct to fufill
+// BaseHTMLBody can be embedded in another struct to allow that struct to fulfill
 // the HTMLBody interface.
 type BaseHTMLBody struct {
 	Name string

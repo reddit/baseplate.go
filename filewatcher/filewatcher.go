@@ -155,7 +155,7 @@ type Config struct {
 	// It's used to avoid short bursts of fs events (for example, when watching a
 	// directory) causing reading and parsing repetively.
 	//
-	// Defaut to DefaultFSEventsDelay.
+	// Default to DefaultFSEventsDelay.
 	FSEventsDelay time.Duration `yaml:"fsEventsDelay"`
 }
 

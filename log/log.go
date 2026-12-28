@@ -247,7 +247,7 @@ func Sync() error {
 	return internalv2compat.GlobalLogger().Sync()
 }
 
-// With wraps around the underline logger's With.
+// With wraps around the underlying logger's With.
 func With(args ...interface{}) *zap.SugaredLogger {
 	return internalv2compat.GlobalLogger().With(args...)
 }

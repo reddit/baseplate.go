@@ -77,7 +77,7 @@ type ClientPoolConfig struct {
 	// "var/run/thrift.socket" (a relative path).
 	Addr string `yaml:"addr"`
 
-	// InitialConnections is the desired inital number of thrift connections
+	// InitialConnections is the desired initial number of thrift connections
 	// created by the client pool.
 	//
 	// If an error occurred when we try to establish the initial N connections for
@@ -107,7 +107,7 @@ type ClientPoolConfig struct {
 	// If this is not set, the default duration is 5 minutes
 	// (see DefaultMaxConnectionAge).
 	//
-	// To disable this and keep connections in the pool indefinetly, set this to
+	// To disable this and keep connections in the pool indefinitely, set this to
 	// a negative value.
 	//
 	// MaxConnectionAgeJitter is the ratio of random jitter +/- on top of
@@ -268,7 +268,7 @@ func (c ClientPoolConfig) ToTConfiguration() *thrift.TConfiguration {
 }
 
 // BaseplateClientPoolConfig provides a more concrete Validate method tailored
-// to validating baseplate service confgiurations.
+// to validating baseplate service configurations.
 type BaseplateClientPoolConfig ClientPoolConfig
 
 // Validate checks the BaseplateClientPoolConfig for any missing or erroneous values.
@@ -498,7 +498,7 @@ func newClientPool(
 		// 2. we failed to get a open client from the pool when trying to use it,
 		//    so we have to fallback to call opener to open a new one
 		//
-		// so this counter gives us _good enough_ data (when igoring scenario 1),
+		// so this counter gives us _good enough_ data (when ignoring scenario 1),
 		// in combination with clientPoolGetsCounter, to understand how many client
 		// calls had to do dns on hot path.
 		clientPoolOpenerCounter.With(prometheus.Labels{

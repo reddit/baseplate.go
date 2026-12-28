@@ -40,7 +40,7 @@ const (
 	// InitialClientConnections is the value that is always used for
 	// ServerConfig.ClientConfig.InitialConnections.
 	//
-	// We default to 0 becaues the service is not started in NewBaseplateServer so
+	// We default to 0 because the service is not started in NewBaseplateServer so
 	// we do not want to try to connect to it when initializing the ClientPool.
 	InitialClientConnections = 0
 
@@ -113,7 +113,7 @@ func (s *Server) Start(ctx context.Context) {
 	time.Sleep(10 * time.Millisecond)
 }
 
-// Close the underying Server and Baseplate as well as the thriftbp.ClientPool.
+// Close the underlying Server and Baseplate as well as the thriftbp.ClientPool.
 func (s *Server) Close() error {
 	closers := batchcloser.New()
 	// close the ClientPool first so the server doesn't hang waiting for it to

@@ -19,7 +19,7 @@ type CountedTServerTransport struct {
 	thrift.TServerTransport
 }
 
-// Accept implements thrift.TServerTransport by retruning a thrift.TTransport
+// Accept implements thrift.TServerTransport by returning a thrift.TTransport
 // that counts the number of client connections.
 func (m *CountedTServerTransport) Accept() (thrift.TTransport, error) {
 	transport, err := m.TServerTransport.Accept()

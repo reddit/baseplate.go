@@ -305,7 +305,7 @@ func WithOptions(options ...Option) Option {
 // It's used to avoid short bursts of fs events (for example, when watching a
 // directory) causing reading and parsing repetively.
 //
-// Defaut to DefaultFSEventsDelay.
+// Default to DefaultFSEventsDelay.
 func WithFSEventsDelay(delay time.Duration) Option {
 	return func(o *opts) {
 		o.fsEventsDelay = delay

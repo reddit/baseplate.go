@@ -8,7 +8,7 @@ import (
 	"github.com/reddit/baseplate.go/tracing"
 )
 
-// Config is the confuration struct for the metricsbp package.
+// Config is the configuration struct for the metricsbp package.
 //
 // Can be deserialized from YAML.
 type Config struct {

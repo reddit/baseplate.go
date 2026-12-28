@@ -173,7 +173,7 @@ func (v *RolloutVariantSet) validate(variants []Variant) error {
 	return nil
 }
 
-// ChooseVariant deterministically choose a percentage-based variant. Every
+// ChooseVariant deterministically chooses a percentage-based variant. Every
 // call with the same bucket and variants will result in the same answer.
 func (v *RolloutVariantSet) ChooseVariant(bucket int) string {
 	if bucket < int(v.variant.Size*float64(v.buckets)) {

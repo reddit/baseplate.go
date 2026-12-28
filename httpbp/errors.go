@@ -203,7 +203,7 @@ func (r *ErrorResponse) WithDetails(details map[string]string) *ErrorResponse {
 	return r
 }
 
-// WithRawResponse is used to set the respose to return when using a Raw content
+// WithRawResponse is used to set the response to return when using a Raw content
 // writer.
 //
 // This is ignored when using any other content writer.
@@ -318,7 +318,7 @@ func RawError(resp *ErrorResponse, cause error, contentType string) HTTPError {
 // RegisterDefaultErrorTemplate adds the default HTML template for error pages to the
 // given templates and returns the result.
 //
-// This only registeres the single, shared, default template, if you want to
+// This only registers the single, shared, default template, if you want to
 // use custom HTML templates for specific errors, you will need to customize the
 // template name on the error by calling `SetTemplateName`
 func RegisterDefaultErrorTemplate(t *template.Template) (*template.Template, error) {

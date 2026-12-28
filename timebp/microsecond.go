@@ -32,7 +32,7 @@ func (ts TimestampMicrosecond) ToTime() time.Time {
 	return time.Time(ts)
 }
 
-// MarshalText implemnts encoding.TextMarshaler.
+// MarshalText implements encoding.TextMarshaler.
 func (ts TimestampMicrosecond) MarshalText() ([]byte, error) {
 	t := ts.ToTime()
 	if t.IsZero() {

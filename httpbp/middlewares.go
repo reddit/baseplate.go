@@ -532,7 +532,7 @@ func GetUntrustedBaseplateHeaders(ctx context.Context) (map[string]string, bool)
 	return h, ok
 }
 
-// SecretsStore is the minimum inteface required for the ServerBaseplateHeadersMiddleware and ClientBaseplateHeadersMiddleware.
+// SecretsStore is the minimum interface required for the ServerBaseplateHeadersMiddleware and ClientBaseplateHeadersMiddleware.
 //
 // *secrets.Store fulfills this interface but an interface is used so that a service using v2 secrets can still use
 // these middlewares if needed through an interop library.

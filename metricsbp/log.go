@@ -14,7 +14,7 @@ type LogWrapperArgs struct {
 	// The metrics path of the counter.
 	//
 	// Optional. If it's non-empty,
-	// every time the generaged log.Wrapper is called, counter will be added by 1.
+	// every time the generated log.Wrapper is called, counter will be added by 1.
 	Counter string
 
 	// Additional tags to be applied to the metrics, optional.

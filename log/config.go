@@ -1,6 +1,6 @@
 package log
 
-// Config is the confuration struct for the log package.
+// Config is the configuration struct for the log package.
 //
 // Can be deserialized from YAML.
 type Config struct {

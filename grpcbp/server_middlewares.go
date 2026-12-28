@@ -83,7 +83,7 @@ func InjectEdgeContextInterceptorStreaming(impl ecinterface.Interface) grpc.Stre
 
 // InitializeEdgeContext sets an edge request context created from the gRPC
 // headers set on the context onto the context and configures gRPC to forward
-// the edge requent context header on any gRPC calls made by the server.
+// the edge request context header on any gRPC calls made by the server.
 func InitializeEdgeContext(ctx context.Context, impl ecinterface.Interface) context.Context {
 	md, ok := metadata.FromIncomingContext(ctx)
 	if !ok {
